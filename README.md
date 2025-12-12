@@ -99,7 +99,4 @@ Open in Power BI Desktop
 
 Explore the visuals & filters
 
-🤝 Connect With Me
-
-If you liked this project or want to collaborate, feel free to connect!
-LinkedIn: https://www.linkedin.com/in/neha-jaiswal-736750359/
+If you liked this project, feel free to star it!
